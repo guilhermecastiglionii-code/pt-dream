@@ -2,17 +2,14 @@ name: Atualizar dados
 
 on:
   schedule:
-    # O GitHub atrasa rodadas agendadas (às vezes horas). Por isso há rodadas ANTES do server save
-    # (10h de Berlim = 08:00 UTC no verão europeu, 09:00 UTC no inverno): o script espera o SS
-    # e lê o highscore assim que vira. As rodadas da tarde só completam o que faltar.
-    - cron: "17 5 * * *"
-    - cron: "17 6 * * *"
-    - cron: "17 7 * * *"
-    - cron: "17 8 * * *"
+    # Todo dia às 4:50 de Brasília (07:50 UTC; o Brasil não tem horário de verão).
+    # O server save é 10h de Berlim: 06:00 de Brasília no inverno europeu e 05:00 no verão.
+    # O script espera o server save e lê o highscore assim que ele vira.
+    - cron: "50 7 * * *"
+    # Reservas: o GitHub às vezes atrasa ou pula rodadas agendadas. Elas só completam o que faltar.
     - cron: "40 9 * * *"
     - cron: "40 11 * * *"
     - cron: "40 14 * * *"
-    - cron: "40 17 * * *"
   push:
     branches: [main]
     paths: ["scripts/**", ".github/workflows/**"]

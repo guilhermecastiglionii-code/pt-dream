@@ -1,6 +1,6 @@
 """Leitura diária do highscore do Tibia para o site PT Dream.
 
-Roda no GitHub Actions, 5 vezes por dia depois do server save (10h de Berlim).
+Roda no GitHub Actions todo dia às 4:50 de Brasília e espera o server save (10h de Berlim).
 Lê a configuração (chars da PT e servidores do ranking) do Firestore, busca o
 highscore na API TibiaData e grava os arquivos em data/.
 

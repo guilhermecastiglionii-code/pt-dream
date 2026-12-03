@@ -269,6 +269,18 @@ button[type="submit"],#syncBtn,.ptbtn[aria-pressed="true"]{background:linear-gra
 button.x,button.x:hover{background:transparent;border:none;box-shadow:none;text-shadow:none;color:var(--dim);filter:none}
 button.x:hover{color:var(--bad)}
 @media (max-width:560px){.tab{min-width:76px;padding:6px 8px;font-size:10.5px}.tab img{width:28px;height:27px}}
+/* split */
+textarea{font:12px/1.4 Consolas,"DejaVu Sans Mono",monospace;text-transform:none;letter-spacing:0;font-weight:400;color:var(--ink);background:#08100b;border:1px solid var(--edge);box-shadow:inset 0 1px 3px #000;border-radius:1px;padding:6px 8px;width:100%;resize:vertical}
+.sbar{display:flex;gap:8px;align-items:end;flex-wrap:wrap}
+.sbar label{width:170px}
+.sbar button.ghost{padding:6px 10px}
+td.pay{color:var(--bad);font-weight:700} td.rec{color:var(--good);font-weight:700}
+.trl{display:grid;gap:6px;margin-top:10px}
+.trl div{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline;background:#0e1812;border:1px solid var(--line);padding:6px 10px;font-size:12px}
+.trl code{font-family:Consolas,"DejaVu Sans Mono",monospace;color:var(--gold-2)}
+.chk{display:inline-flex;gap:6px;align-items:center;text-transform:none;letter-spacing:0;font-size:12px;color:var(--ink);font-weight:400}
+.chk input{width:auto}
+.ve input.w-n{width:70px}
 </style>
 
 </head><body>
@@ -293,6 +305,7 @@ button.x:hover{color:var(--bad)}
     <button class="tab" role="tab" id="t-metas" aria-controls="p-metas" aria-selected="false"><img src="img/ic-metas.png" alt="" width="34" height="33"><span>Metas</span></button>
     <button class="tab" role="tab" id="t-boost" aria-controls="p-boost" aria-selected="false"><img src="img/ic-boost.png" alt="" width="34" height="33"><span>Boost e TC</span></button>
     <button class="tab" role="tab" id="t-vendas" aria-controls="p-vendas" aria-selected="false"><img src="img/ic-vendas.png" alt="" width="34" height="33"><span>Vendas</span></button>
+    <button class="tab" role="tab" id="t-split" aria-controls="p-split" aria-selected="false"><img src="img/ic-split.svg" alt="" width="34" height="33"><span>Split</span></button>
     <button class="tab" role="tab" id="t-ajustes" aria-controls="p-ajustes" aria-selected="false"><img src="img/ic-ajustes.png" alt="" width="34" height="33"><span>Ajustes</span></button>
   </div>
 
@@ -338,7 +351,12 @@ button.x:hover{color:var(--bad)}
         <label for="cB1">TC boost 1ª h<input id="cB1" type="number"></label>
         <label for="cB2">TC boost 2ª h<input id="cB2" type="number"></label>
         <label for="cB3">TC boost 3ª h<input id="cB3" type="number"></label>
-      </div></div>
+        <label for="cB4">TC boost 4ª h<input id="cB4" type="number"></label>
+        <label for="cB5">TC boost 5ª h<input id="cB5" type="number"></label>
+        <label for="cCard">TC por prey card<input id="cCard" type="number"></label>
+        <label for="cGold">1 TC no market (gp)<input id="cGold" type="number" step="1000" placeholder="40000"></label>
+      </div>
+      <p class="note" style="margin:0;padding:0 12px 12px">O preço do boost sobe a cada compra no mesmo dia (30, 45, 90, 180, 360 TC; máximo 5). Prey card custa 10 TC. O preço do TC em gp é usado para descontar prey e boost no split.</p></div>
   </div>
 
   <!-- VENDAS -->
@@ -356,6 +374,21 @@ button.x:hover{color:var(--bad)}
       </form></div>
     <div class="ro" id="vendRO" hidden>Você está só vendo. Para editar, clique em <b>Entrar para editar</b> no topo com uma conta Google liberada pelo Gabz.</div>
     <div class="win"><div class="win-t"><h2>Itens</h2><span class="note" id="vendNote"></span></div><div class="win-b scroll"><table id="vendas" class="ve"></table></div></div>
+  </div>
+
+  <!-- SPLIT -->
+  <div role="tabpanel" id="p-split" aria-labelledby="t-split" hidden>
+    <div class="kpis" id="skpis"></div>
+    <div class="win"><div class="win-t"><h2>Split do dia</h2><span class="note" id="sNote"></span></div>
+      <div class="win-b" style="display:grid;gap:10px">
+        <div class="sbar"><button type="button" class="ghost" id="sPrev" aria-label="Dia anterior">◀</button><label for="sDay">Dia<input id="sDay" type="date"></label><button type="button" class="ghost" id="sNext" aria-label="Próximo dia">▶</button></div>
+        <label for="sText">Colar o Party Hunt Analyser<textarea id="sText" rows="7" placeholder="Session data: From 2026-12-03, 14:00:00 to 2026-12-03, 17:00:00&#10;Session: 03:00h&#10;Loot Type: Market&#10;Loot: ...&#10;Supplies: ...&#10;Balance: ...&#10;Gabz Implacavel (Leader)&#10;	Loot: ..."></textarea></label>
+        <div class="wl"><button id="sAddBtn" type="button">Adicionar hunt</button><span class="note">No jogo: Party Hunt Analyser → copiar. Dá para colar várias hunts no mesmo dia. Hunt que começa antes das 4:50 conta no dia anterior.</span></div>
+      </div></div>
+    <div class="win"><div class="win-t"><h2>Hunts do dia</h2><span class="note" id="hNote"></span></div><div class="win-b scroll" id="sHunts"></div></div>
+    <div class="win"><div class="win-t"><h2>Gastos com prey e boost</h2><span class="note" id="gNote"></span></div><div class="win-b scroll" id="sGastos"></div></div>
+    <div class="win"><div class="win-t"><h2>Divisão</h2><span class="note" id="dNote"></span></div><div class="win-b" id="sDiv"></div></div>
+    <div class="win"><div class="win-t"><h2>Resumo do mês</h2><span class="note" id="mNote"></span></div><div class="win-b scroll" id="sMes"></div></div>
   </div>
 
   <!-- AJUSTES -->
@@ -386,7 +419,7 @@ button.x:hover{color:var(--bad)}
       <p class="note" style="margin:0;padding:0 14px 14px">O char precisa estar no top 1000 de level do Collabra. Se ele estiver no top 300, os dados aparecem na hora. Se não, entram na próxima leitura, logo depois do server save.</p></div>
   </div>
 
-  <p class="foot">Level e XP do highscore oficial (TibiaData), lidos todo dia logo depois do server save (10h de Berlim). Só entram páginas já atualizadas depois do server save. A XP do dia vem do GuildStats quando os números dele batem com o highscore oficial. Dados de 06/09 a 05/10 vieram da planilha (GuildStats).</p>
+  <p class="foot">Atualização automática todo dia às 4:50 (Brasília). O highscore oficial (TibiaData) só muda no server save (10h de Berlim), então a leitura espera ele e grava logo em seguida. Com o site aberto, os dados novos entram sozinhos. Só entram páginas já atualizadas depois do server save. A XP do dia vem do GuildStats quando os números dele batem com o highscore oficial. Dados de 06/09 a 05/10 vieram da planilha (GuildStats).</p>
 </div>
 
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
@@ -431,7 +464,7 @@ function gameDay(){const t=new Date(Date.now()-3*3600e3+dayMs).toISOString().sli
   for(let i=0;i<3&&Date.now()<ssAt(s).getTime();i++)s=iso(new Date(toDate(s)-dayMs));return iso(new Date(toDate(s)-dayMs))}
 
 /* abas */
-const TABS=["painel","ranking","metas","boost","vendas","ajustes"];
+const TABS=["painel","ranking","metas","boost","vendas","split","ajustes"];
 function showTab(t){if(!TABS.includes(t))t="painel";TABS.forEach(x=>{$("t-"+x).setAttribute("aria-selected",x===t);$("p-"+x).hidden=x!==t});try{localStorage.setItem("ptTab",t)}catch(e){}}
 TABS.forEach(x=>$("t-"+x).addEventListener("click",()=>showTab(x)));
 $("t-painel").parentElement.addEventListener("keydown",e=>{if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return;const i=TABS.findIndex(x=>$("t-"+x).getAttribute("aria-selected")==="true");const n=TABS[(i+(e.key==="ArrowRight"?1:TABS.length-1))%TABS.length];showTab(n);$("t-"+n).focus()});
@@ -479,7 +512,7 @@ function renderPtBar(){const l=ptList();selChars();const opts=l.length>1?[...l,"
   $("worldSub").textContent=`Mundo ${ptWorld()} · ${S.ptSel==="Todas"?"todas as PTs":S.ptSel}`;
   document.querySelectorAll(".ptlist").forEach(d=>d.innerHTML=l.map(n=>`<option value="${esc(n)}">`).join(""))}
 $("ptBar").addEventListener("click",e=>{const b=e.target.closest("button[data-pt]");if(!b)return;S.ptSel=b.dataset.pt;try{localStorage.setItem("ptSel",S.ptSel)}catch(x){}render()});
-function render(){if(!S.cfg)return;renderWorlds();renderAdmins();renderPtBar();const stats=selChars().map(charStats);renderStatus();renderPainel(stats);renderRanking();renderMetas(stats);renderCalc();renderVendas();renderAjustes()}
+function render(){if(!S.cfg)return;renderWorlds();renderAdmins();renderPtBar();const stats=selChars().map(charStats);renderStatus();renderPainel(stats);renderRanking();renderMetas(stats);renderCalc();renderVendas();renderSplit();renderAjustes()}
 
 /* ranking do servidor */
 const VAB={"Royal Paladin":"RP","Paladin":"P","Elder Druid":"ED","Druid":"D","Master Sorcerer":"MS","Sorcerer":"S","Elite Knight":"EK","Knight":"K","Exalted Monk":"EM","Monk":"M","None":"N"};
@@ -636,7 +669,8 @@ function renderMetas(stats){
 
 function calcVals(){const c=S.cfg;return{base:+c.xpHoraBase||0,pac:+c.tcPacote||250,reais:+c.tcReais||0,b:(c.boostTc||[30,45,90]).map(Number)}}
 function renderCalc(){const v=calcVals();
-  [["cBase",v.base],["cPac",v.pac],["cReais",v.reais],["cB1",v.b[0]],["cB2",v.b[1]],["cB3",v.b[2]]].forEach(([id,val])=>{if(document.activeElement!==$(id))$(id).value=val});
+  const pr=prices();
+  [["cBase",v.base],["cPac",v.pac],["cReais",v.reais],["cB1",pr.boost[0]],["cB2",pr.boost[1]],["cB3",pr.boost[2]],["cB4",pr.boost[3]],["cB5",pr.boost[4]],["cCard",pr.card],["cGold",pr.tcGp||""]].forEach(([id,val])=>{if(document.activeElement!==$(id))$(id).value=val});
   const sem=v.base*1.5,com=v.base*2.25,tcR=v.pac?v.reais/v.pac:0;
   $("calcNote").innerHTML=`sem boost <b class="num">${fx(sem)}/h</b> · com boost <b class="num">${fx(com)}/h</b> · 1 TC = <b class="num">${brl(tcR)}</b>`;
   $("scen").innerHTML=[0,1,2,3].map(k=>{let xp=0,tc=0;for(let i=0;i<3;i++){if(i<k){xp+=com;tc+=v.b[i]}else xp+=sem}
@@ -693,12 +727,115 @@ $("ajustes").addEventListener("click",e=>{const b=e.target.closest("button[data-
   if(!rmArm[i]){rmArm[i]=1;b.textContent="remover?";b.style.color="var(--bad)";b.style.fontSize="12px";setTimeout(()=>{rmArm[i]=0;if(b.isConnected){b.textContent="×";b.style.color="";b.style.fontSize=""}},3000);return}
   rmArm[i]=0;const chars=JSON.parse(JSON.stringify(S.cfg.chars));chars.splice(i,1);saveCfg({chars})});
 
+/* ===== split diário (Party Hunt Analyser) ===== */
+/*SPLIT-CORE*/
+const CUT="04:50";/* o dia vira às 4:50 (Brasília) */
+const num=s=>{const t=String(s??"").replace(/[^\d-]/g,"");return t&&t!=="-"?+t:0};
+function parseAnalyser(txt){const h={players:[]};let cur=null;
+  for(const raw of String(txt||"").split(/\r?\n/)){const l=raw.trim();if(!l)continue;let m;
+    if(m=l.match(/^Session data:\s*From\s+(\d{4}-\d{2}-\d{2}),?\s*(\d{1,2}:\d{2})(?::\d{2})?\s+to\s+(\d{4}-\d{2}-\d{2}),?\s*(\d{1,2}:\d{2})/i)){h.from=m[1]+" "+m[2].padStart(5,"0");h.to=m[3]+" "+m[4].padStart(5,"0");continue}
+    if(m=l.match(/^Session:\s*(.+)$/i)){h.dur=m[1].trim();continue}
+    if(m=l.match(/^Loot Type:\s*(.+)$/i)){h.lootType=m[1].trim();continue}
+    if(m=l.match(/^(Loot|Supplies|Balance|Damage|Healing):\s*(.*)$/i)){const k=m[1].toLowerCase();if(cur){cur[k]=num(m[2]);if(k==="balance")cur.hasBal=1}continue}
+    if(!l.includes(":")){cur={name:l.replace(/\s*\(leader\)\s*/i,"").trim(),leader:/\(leader\)/i.test(l),loot:0,supplies:0,balance:0};if(cur.name)h.players.push(cur)}}
+  h.players.forEach(p=>{if(!p.hasBal)p.balance=p.loot-p.supplies;delete p.hasBal;["damage","healing"].forEach(k=>{if(p[k]==null)p[k]=0})});
+  if(!h.players.length)return null;
+  h.loot=h.players.reduce((a,p)=>a+p.loot,0);h.supplies=h.players.reduce((a,p)=>a+p.supplies,0);h.balance=h.players.reduce((a,p)=>a+p.balance,0);
+  h.id=(h.from||"")+"|"+(h.to||"")+"|"+h.balance+"|"+h.players.map(p=>p.name).join(",");return h}
+function huntDay(from){if(!from)return null;const[d,t]=from.split(" ");if(t>=CUT)return d;const x=new Date(d+"T12:00:00Z");x.setUTCDate(x.getUTCDate()-1);return x.toISOString().slice(0,10)}
+function priceOf(c){c=c||{};const b=(c.boostTc||[]).map(Number);return{boost:[30,45,90,180,360].map((x,i)=>b[i]||x),card:+c.cardTc||10,
+  tcR:+c.tcPacote?(+c.tcReais||0)/+c.tcPacote:0,tcGp:+c.tcGold||0}}
+function custoOf(g,p){g=g||{};const k=Math.min(5,Math.max(0,Math.round(+g.boost||0)));const tc=p.boost.slice(0,k).reduce((a,x)=>a+x,0)+Math.max(0,+g.cards||0)*p.card;
+  return{tc,brl:tc*p.tcR,gp:Math.round(tc*p.tcGp+Math.max(0,+g.gold||0))}}
+/* acerto: em cada hunt, cada um fica com a média do balance da hunt; prey e boost entram como gasto da PT
+   (quem pagou é reembolsado e o total é dividido entre os membros do dia) */
+function calcSplit(doc,p,fallback){const hunts=doc.hunts||[],add=(m,k,v)=>m.set(k,(m.get(k)||0)+v),bal=new Map(),share=new Map(),diff=new Map();let lucro=0;
+  const mem=[];hunts.forEach(h=>(h.players||[]).forEach(x=>{if(!mem.includes(x.name))mem.push(x.name)}));if(!mem.length)(fallback||[]).forEach(n=>mem.push(n));
+  hunts.forEach(h=>{const ps=h.players||[],n=ps.length;if(!n)return;const tot=ps.reduce((a,x)=>a+(+x.balance||0),0);lucro+=tot;
+    ps.forEach(x=>{add(bal,x.name,+x.balance||0);add(share,x.name,tot/n);add(diff,x.name,(+x.balance||0)-tot/n)})});
+  const g=doc.gastos||{},inc=doc.incluirGastos!==false,cost=new Map();let C=0,tc=0,brl=0;
+  mem.forEach(n=>{const c=custoOf(g[n],p);cost.set(n,c);C+=c.gp;tc+=c.tc;brl+=c.brl});
+  if(inc&&C&&mem.length)mem.forEach(n=>{add(diff,n,C/mem.length-cost.get(n).gp);add(share,n,-C/mem.length)});
+  const rows=mem.map(n=>({name:n,bal:bal.get(n)||0,cost:cost.get(n),share:Math.round(share.get(n)||0),diff:Math.round(diff.get(n)||0)}));
+  const pay=rows.filter(r=>r.diff>0).map(r=>({n:r.name,v:r.diff})).sort((a,b)=>b.v-a.v),rec=rows.filter(r=>r.diff<0).map(r=>({n:r.name,v:-r.diff})).sort((a,b)=>b.v-a.v),tr=[];
+  let i=0,j=0;while(i<pay.length&&j<rec.length){const v=Math.min(pay[i].v,rec[j].v);if(v>0)tr.push({from:pay[i].n,to:rec[j].n,v});pay[i].v-=v;rec[j].v-=v;if(pay[i].v<=0)i++;if(rec[j].v<=0)j++}
+  return{mem,rows,tr,lucro,C,tc,brl,inc,liq:lucro-(inc?C:0),each:mem.length?(lucro-(inc?C:0))/mem.length:0}}
+/*SPLIT-CORE-END*/
+const prices=()=>priceOf(S.cfg);
+S.splits={};S.splitLocal={};
+function dayNow(){const n=new Date(Date.now()-3*3600e3).toISOString();return huntDay(n.slice(0,10)+" "+n.slice(11,16))}
+function sDay(){const v=$("sDay").value;return /^\d{4}-\d{2}-\d{2}$/.test(v)?v:dayNow()}
+function getDay(d){return S.splits[d]||S.splitLocal[d]||{date:d,hunts:[],gastos:{},incluirGastos:true}}
+const clone=o=>JSON.parse(JSON.stringify(o));
+function sMsg(t,ok){const n=$("sNote");n.textContent=t;n.className="note"+(ok?" saved":"")}
+async function saveDay(doc){doc=clone(doc);doc.date=doc.date||sDay();doc.updatedAt=new Date().toISOString();
+  if(S.db&&S.canWrite){S.splits[doc.date]=doc;render();try{if(!(doc.hunts||[]).length&&!Object.keys(doc.gastos||{}).length)await S.db.doc("splits/"+doc.date).delete();else await S.db.doc("splits/"+doc.date).set(doc);sMsg("Salvo ✔",true)}
+    catch(e){const den=e&&(e.code==="permission-denied"||e.code==="invalid_argument");S.splitLocal[doc.date]=doc;sMsg(den?"Não salvou: sua conta não tem permissão. A conta só fica nesta tela.":"Não salvou: "+(e.message||e.code))}}
+  else{S.splitLocal[doc.date]=doc;sMsg(S.fb?"Conta feita só nesta tela. Entre para salvar para a PT.":"Conta feita só nesta tela.");render()}}
+$("sDay").value=dayNow();
+$("sDay").addEventListener("change",()=>{sMsg("");render()});
+[["sPrev",-1],["sNext",1]].forEach(([id,k])=>$(id).addEventListener("click",()=>{$("sDay").value=iso(new Date(toDate(sDay()).getTime()+k*dayMs));sMsg("");render()}));
+$("sAddBtn").addEventListener("click",()=>{const h=parseAnalyser($("sText").value);
+  if(!h){sMsg("Não reconheci o analyser. Copie pelo botão do Party Hunt Analyser e cole inteiro.");return}
+  const d=huntDay(h.from)||sDay(),doc=clone(getDay(d));doc.date=d;doc.hunts=doc.hunts||[];
+  if(doc.hunts.some(x=>x.id===h.id)){$("sDay").value=d;sMsg("Essa hunt já está lançada em "+d2(d)+".");render();return}
+  doc.hunts.push(h);doc.hunts.sort((a,b)=>(a.from||"").localeCompare(b.from||""));$("sText").value="";
+  const moved=d!==sDay();$("sDay").value=d;saveDay(doc).then(()=>{if(moved)sMsg("Hunt lançada no dia "+d2(d)+" (data do analyser).",true)})});
+$("sHunts").addEventListener("click",e=>{const b=e.target.closest("button[data-hdel]");if(!b)return;
+  if(!b.dataset.arm){b.dataset.arm=1;b.textContent="apagar?";b.style.color="var(--bad)";b.style.fontSize="12px";setTimeout(()=>{if(b.isConnected){delete b.dataset.arm;b.textContent="×";b.style.color="";b.style.fontSize=""}},3000);return}
+  const doc=clone(getDay(sDay()));doc.hunts=(doc.hunts||[]).filter(h=>h.id!==b.dataset.hdel);saveDay(doc)});
+$("sGastos").addEventListener("change",e=>{const t=e.target;const doc=clone(getDay(sDay()));
+  if(t.id==="sInc"){doc.incluirGastos=t.checked;saveDay(doc);return}
+  if(!t.dataset.g)return;doc.gastos=doc.gastos||{};const g=doc.gastos[t.dataset.n]=doc.gastos[t.dataset.n]||{};g[t.dataset.g]=Math.max(0,+t.value||0);
+  if(!g.boost&&!g.cards&&!g.gold)delete doc.gastos[t.dataset.n];t.blur();saveDay(doc)});
+$("sDiv").addEventListener("click",async e=>{const b=e.target.closest("#sCopy");if(!b)return;const txt=b.dataset.txt||"";
+  try{await navigator.clipboard.writeText(txt)}catch(x){const a=document.createElement("textarea");a.value=txt;document.body.appendChild(a);a.select();try{document.execCommand("copy")}catch(y){}a.remove()}
+  b.textContent="Copiado ✔";setTimeout(()=>b.textContent="Copiar transferências",2500)});
+const hm=s=>s?s.slice(11):"–";
+function renderSplit(){if(!S.cfg)return;const d=sDay(),doc=getDay(d),p=prices(),fb=selChars().map(c=>c.name),r=calcSplit(doc,p,fb),dis=(S.canWrite||!S.splits[d])?"":"disabled";
+  const ym=d.slice(0,7),days=[...new Set([...Object.keys(S.splits),...Object.keys(S.splitLocal)])].filter(x=>x.startsWith(ym)).sort();
+  const mes=days.map(x=>({d:x,r:calcSplit(getDay(x),p,fb),n:(getDay(x).hunts||[]).length}));
+  const mesLiq=mes.reduce((a,m)=>a+m.r.liq,0);
+  $("skpis").innerHTML=[["Lucro da PT no dia",fx(r.liq),r.inc&&r.C?"já sem prey e boost":"soma do balance das hunts",1],["Para cada um",fx(r.each),r.mem.length+" membros",1],
+    ["Prey e boost no dia",brl(r.brl),nf(r.tc)+" TC"+(p.tcGp?" · "+fx(r.C)+" gp":""),0],["Lucro da PT no mês",fx(mesLiq),mes.length+" dia"+(mes.length===1?"":"s")+" com split",1]]
+    .map(([l,v,s,c])=>`<div class="win kpi"><span>${l}</span><b class="num${c?" coin":""}">${v}</b><small>${esc(s)}</small></div>`).join("");
+  $("sAddBtn").disabled=false;
+  const hs=doc.hunts||[];$("hNote").textContent=hs.length?hs.length+" hunt"+(hs.length>1?"s":"")+" · "+d2(d):d2(d);
+  $("sHunts").innerHTML=hs.length?`<table><thead><tr><th>Horário</th><th>Duração</th><th>Jogadores</th><th>Loot</th><th>Supplies</th><th>Balance</th><th></th></tr></thead><tbody>${hs.map(h=>`<tr><td>${h.from?d2(h.from.slice(0,10))+" "+hm(h.from)+" → "+hm(h.to):"–"}</td><td>${esc(h.dur||"–")}</td><td style="text-align:left;white-space:normal">${h.players.map(x=>esc(first(x.name))).join(", ")}</td><td class="num">${fx(h.loot)}</td><td class="num">${fx(h.supplies)}</td><td class="num ${h.balance<0?"pay":""}">${fx(h.balance)}</td><td>${!dis?`<button class="x" type="button" data-hdel="${esc(h.id)}" aria-label="Apagar hunt">×</button>`:""}</td></tr>`).join("")}</tbody></table>`
+    :`<div class="empty">Nenhuma hunt neste dia. Cole o analyser acima.</div>`;
+  if(!$("sGastos").contains(document.activeElement)){const g=doc.gastos||{};
+    $("gNote").textContent=`boost ${p.boost.join("/")} TC · prey card ${p.card} TC · 1 TC = ${brl(p.tcR)}${p.tcGp?" · "+fx(p.tcGp)+" gp":""}`;
+    $("sGastos").innerHTML=r.mem.length?`<table class="ve"><thead><tr><th>Char</th><th>Boosts</th><th>Prey cards</th><th>Gold em prey (gp)</th><th>TC</th><th>R$</th><th>gp</th></tr></thead><tbody>${r.rows.map(x=>{const v=g[x.name]||{};
+      return`<tr><td>${esc(x.name)}</td><td><select data-g="boost" data-n="${esc(x.name)}" aria-label="Boosts de ${esc(x.name)}" ${dis} style="width:70px">${[0,1,2,3,4,5].map(k=>`<option value="${k}"${k===(+v.boost||0)?" selected":""}>${k}</option>`).join("")}</select></td>
+      <td><input class="w-n" type="number" min="0" data-g="cards" data-n="${esc(x.name)}" value="${v.cards||""}" placeholder="0" aria-label="Prey cards de ${esc(x.name)}" ${dis}></td>
+      <td><input class="w-p" type="number" min="0" step="10000" data-g="gold" data-n="${esc(x.name)}" value="${v.gold||""}" placeholder="0" aria-label="Gold em prey de ${esc(x.name)}" ${dis}></td>
+      <td class="num">${nf(x.cost.tc)}</td><td class="num">${brl(x.cost.brl)}</td><td class="num">${fx(x.cost.gp)}</td></tr>`}).join("")}
+      <tr class="total"><td>Total</td><td></td><td></td><td></td><td class="num">${nf(r.tc)}</td><td class="num">${brl(r.brl)}</td><td class="num">${fx(r.C)}</td></tr></tbody></table>
+      <div class="wl" style="margin-top:10px"><label class="chk"><input type="checkbox" id="sInc" ${r.inc?"checked":""} ${dis}>Descontar prey e boost no split (quem pagou é reembolsado e o gasto é dividido entre todos)</label></div>
+      ${r.inc&&r.tc&&!p.tcGp?`<p class="note" style="margin:6px 0 0;color:var(--warn)">Para descontar o TC no split, informe o preço de 1 TC em gp na aba Boost e TC. Por enquanto só o gold entra na conta.</p>`:""}`
+      :`<div class="empty">Os membros aparecem quando houver hunt no dia.</div>`}
+  $("dNote").textContent=r.mem.length?`${fx(r.liq)} ÷ ${r.mem.length}`:"";
+  const txt=r.tr.map(t=>`${t.from}: transfer ${t.v} to ${t.to}`).join("\n");
+  $("sDiv").innerHTML=hs.length||r.C?`<div class="scroll"><table><thead><tr><th>Char</th><th>Balance nas hunts</th><th>Prey e boost (gp)</th><th>Parte de cada</th><th>Acerto</th></tr></thead><tbody>${r.rows.map(x=>`<tr><td>${esc(x.name)}</td><td class="num">${fx(x.bal)}</td><td class="num">${x.cost.gp&&r.inc?"−"+fx(x.cost.gp):"–"}</td><td class="num">${fx(x.share)}</td><td class="num ${x.diff>0?"pay":x.diff<0?"rec":""}">${x.diff>0?"paga "+fx(x.diff):x.diff<0?"recebe "+fx(-x.diff):"ok"}</td></tr>`).join("")}</tbody></table></div>
+    ${r.tr.length?`<div class="trl">${r.tr.map(t=>`<div><b>${esc(first(t.from))}</b> paga <b>${fx(t.v)}</b> para <b>${esc(first(t.to))}</b><code>transfer ${t.v} to ${esc(t.to)}</code></div>`).join("")}</div>
+      <div class="wl" style="margin-top:10px"><button type="button" id="sCopy" data-txt="${esc(txt)}">Copiar transferências</button><span class="note">Comando para falar no banco (NPC) do Tibia.</span></div>`:`<p class="note" style="margin:10px 0 0">Ninguém precisa transferir.</p>`}`
+    :`<div class="empty">A divisão aparece quando houver hunt no dia.</div>`;
+  $("mNote").textContent=ym.slice(5)+"/"+ym.slice(0,4);
+  if(!mes.length){$("sMes").innerHTML=`<div class="empty">Nenhum split neste mês.</div>`;return}
+  const tot={};mes.forEach(m=>m.r.rows.forEach(x=>{const o=tot[x.name]=tot[x.name]||{share:0,tc:0,brl:0,dias:0};o.share+=x.share;o.tc+=x.cost.tc;o.brl+=x.cost.brl;o.dias++}));
+  $("sMes").innerHTML=`<table><thead><tr><th>Dia</th><th>Hunts</th><th>Membros</th><th>Lucro da PT</th><th>Para cada um</th><th>Prey e boost</th></tr></thead><tbody>${mes.map(m=>`<tr><td><button class="ghost" type="button" data-goday="${m.d}" style="padding:2px 8px">${d2(m.d)}</button></td><td class="num">${m.n}</td><td class="num">${m.r.mem.length}</td><td class="num">${fx(m.r.liq)}</td><td class="num">${fx(m.r.each)}</td><td class="num">${brl(m.r.brl)} · ${nf(m.r.tc)} TC</td></tr>`).join("")}
+    <tr class="total"><td>Mês</td><td class="num">${mes.reduce((a,m)=>a+m.n,0)}</td><td></td><td class="num">${fx(mesLiq)}</td><td></td><td class="num">${brl(mes.reduce((a,m)=>a+m.r.brl,0))} · ${nf(mes.reduce((a,m)=>a+m.r.tc,0))} TC</td></tr></tbody></table>
+    <table style="margin-top:12px"><thead><tr><th>Char</th><th>Dias</th><th>Lucro no mês</th><th>Prey e boost (TC)</th><th>Prey e boost (R$)</th></tr></thead><tbody>${Object.entries(tot).sort((a,b)=>b[1].share-a[1].share).map(([n,o])=>`<tr><td>${esc(n)}</td><td class="num">${o.dias}</td><td class="num">${fx(o.share)}</td><td class="num">${nf(o.tc)}</td><td class="num">${brl(o.brl)}</td></tr>`).join("")}</tbody></table>`}
+$("sMes").addEventListener("click",e=>{const b=e.target.closest("button[data-goday]");if(!b)return;$("sDay").value=b.dataset.goday;sMsg("");render();$("p-split").scrollIntoView({behavior:"smooth"})});
+
 /* escrita */
 let cfgTimer=null,cfgBusy=Promise.resolve();
 function saveCfg(patch){Object.assign(S.cfg,patch);render();if(!S.db||!S.canWrite)return;clearTimeout(cfgTimer);
   cfgTimer=setTimeout(()=>{const body=JSON.parse(JSON.stringify(S.cfg));cfgBusy=cfgBusy.then(()=>S.db.doc("config/main").set(body)).catch(e=>{if(e&&(e.code==="permission-denied"||e.code==="invalid_argument")){S.canWrite=false;render();alertRO()}})},700)}
 ["cBase","cPac","cReais"].forEach(id=>$(id).addEventListener("input",e=>{const k={cBase:"xpHoraBase",cPac:"tcPacote",cReais:"tcReais"}[id];saveCfg({[k]:+e.target.value||0})}));
-["cB1","cB2","cB3"].forEach((id,i)=>$(id).addEventListener("input",e=>{const b=[...(S.cfg.boostTc||[30,45,90])];b[i]=+e.target.value||0;saveCfg({boostTc:b})}));
+["cB1","cB2","cB3","cB4","cB5"].forEach((id,i)=>$(id).addEventListener("input",e=>{const b=[...prices().boost];b[i]=+e.target.value||0;saveCfg({boostTc:b})}));
+$("cCard").addEventListener("input",e=>saveCfg({cardTc:+e.target.value||0}));
+$("cGold").addEventListener("input",e=>saveCfg({tcGold:+e.target.value||0}));
 $("ajustes").addEventListener("change",e=>{const t=e.target;if(!t.dataset.k)return;const chars=JSON.parse(JSON.stringify(S.cfg.chars)),c=chars[+t.dataset.i];
   if(t.dataset.k==="meta")c.meta=+t.value||null;
   else if(t.dataset.k==="skillCat"){c.skillCat=t.value;c.skillName=SKILLS[t.value];c.skill=null}
@@ -770,6 +907,7 @@ function updAuthUI(){const b=$("authBtn");$("syncBtn").hidden=!(S.fb&&S.user);if
       db.collection("snaps").onSnapshot(q=>{S.snapsFb={};q.docs.forEach(d=>{S.snapsFb[d.id]=d.data()});mergeSnaps();render()},()=>{});
       $("syncBtn").addEventListener("click",atualizarAgora);
       db.collection("vendas").onSnapshot(q=>{S.fbVendas=1;S.vendas=q.docs.map(d=>({id:d.id,...d.data()}));if(!q.size&&S.needImport)S.vendas=Object.entries(seed.vendas||{}).map(([id,v])=>({id,...v}));render()},()=>{});
+      db.collection("splits").orderBy("date","desc").limit(400).onSnapshot(q=>{S.splits={};q.docs.forEach(d=>{const v=d.data();if(v&&v.date)S.splits[v.date]=v});render()},()=>{});
       updAuthUI();
     }catch(e){S.fb=0;useSeed(seed);syncWorldSel();syncSubs();render()}
   }else{useSeed(seed);syncWorldSel();syncSubs();render()}
@@ -778,6 +916,11 @@ function updAuthUI(){const b=$("authBtn");$("syncBtn").hidden=!(S.fb&&S.user);if
       b.addEventListener("click",async()=>{b.disabled=true;try{const batch=S.db.batch();batch.set(S.db.doc("config/main"),seed.config);Object.entries(seed.vendas||{}).forEach(([id,v])=>batch.set(S.db.doc("vendas/"+id),v));await batch.commit();S.needImport=0;b.remove()}catch(e){b.disabled=false;vendErr(e)}})}}
   const _u=updAuthUI;updAuthUI=function(){_u();showImport()};
   try{const st=JSON.parse(await getText("data/status.json"));S.status=st}catch(e){}
+  /* dados novos (leitura das 4:50): recarrega sozinho, sem atrapalhar quem está digitando */
+  setInterval(async()=>{try{const st=JSON.parse(await getText("data/status.json"));
+    if(S.status&&st.updatedAt&&st.updatedAt!==S.status.updatedAt){S.status=st;
+      try{S.snapsRepo=JSON.parse(await getText("data/snaps.json"))}catch(e){}
+      S.srvIdx=null;S.subs={};S.srv={};mergeSnaps();syncSubs();render()}else if(!S.status)S.status=st}catch(e){}},5*60e3);
 })();
 })();
 </script>
