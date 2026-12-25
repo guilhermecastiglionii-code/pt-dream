@@ -3830,5 +3830,37 @@
 "skill": 119
 }
 }
+},
+"2026-12-24": {
+"source": "tibiadata",
+"ss": "2026-12-25T09:00:00Z",
+"fetchedAt": "2026-12-25T15:13:38Z",
+"chars": {
+"Gabz Implacavel": {
+"exp": 208821322557,
+"level": 2324,
+"skill": 139
+},
+"Marcha Implacavel": {
+"exp": 194711944467,
+"level": 2271,
+"skill": 140
+},
+"Kipersz": {
+"exp": 166807787592,
+"level": 2157,
+"skill": 132
+},
+"Dallasz": {
+"exp": 166788084986,
+"level": 2156,
+"skill": 134
+},
+"Gabz Empacado": {
+"exp": 20307479942,
+"level": 1070,
+"skill": 119
+}
+}
 }
 }
