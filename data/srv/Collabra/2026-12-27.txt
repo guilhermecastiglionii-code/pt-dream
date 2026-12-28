@@ -1,0 +1,500 @@
+1|Dolerozs|Elder Druid|2571|282750573674
+2|Zapecao|Master Sorcerer|2525|267924801644
+3|Radizao|Elite Knight|2516|265061485364
+4|Mega Blastodd|Master Sorcerer|2427|237831344277
+5|Zainzao|Elder Druid|2362|219143046111
+6|Highwin Egoista|Royal Paladin|2343|213912905180
+7|Gabz Implacavel|Royal Paladin|2327|209525659984
+8|Kalixtao|Elder Druid|2285|198413269967
+9|Maziero Egoista|Elder Druid|2285|198328872277
+10|Thor Zynz|Royal Paladin|2276|196207141850
+11|Marcha Implacavel|Elder Druid|2274|195500462566
+12|Alezon|Royal Paladin|2271|194824886013
+13|Tulio Barao|Elite Knight|2245|188165638566
+14|Rafavinsk|Royal Paladin|2220|181887734860
+15|Megazord do Vini|Royal Paladin|2214|180418999419
+16|Barelor|Elder Druid|2197|176408548933
+17|Dallasz|Master Sorcerer|2160|167646656806
+18|Kipersz|Elite Knight|2157|166821150983
+19|Evil Ruan|Master Sorcerer|2149|165128437768
+20|Jotazovisk|Royal Paladin|2140|163102372161
+21|Gulbassauro|Elder Druid|2126|159920075682
+22|Marugo|Master Sorcerer|2114|157059825629
+23|Neo Enterprise|Royal Paladin|2107|155518249203
+24|Zazulejo|Elder Druid|2101|154226556598
+25|Thanatos Celestial|Elder Druid|2096|153247577670
+26|Mael Tadafilado|Elite Knight|2058|144979730424
+27|Cael Goat|Elite Knight|2047|142740095575
+28|Kevashi|Master Sorcerer|2045|142298370965
+29|Gear Five Whisp|Royal Paladin|2029|138854912312
+30|Taknelson|Elder Druid|2016|136355225231
+31|Winy Roven|Elder Druid|2015|135952172053
+32|Dugzeraz|Master Sorcerer|2009|134758830213
+33|Kevash|Master Sorcerer|2006|134203204731
+34|Dim ster|Royal Paladin|1985|130025213356
+35|Koe Psciko|Elite Knight|1976|128242167092
+36|Dolerozz|Elder Druid|1927|119026182460
+37|Guizz Wicked|Elder Druid|1926|118769090628
+38|Mii Cael|Elite Knight|1900|113992144514
+39|Detrator|Elite Knight|1883|111052294871
+40|Ninja Nobushi|Elite Knight|1833|102431587483
+41|Sheng Yu|Royal Paladin|1809|98473207775
+42|Waldir paredao|Elite Knight|1806|97877028285
+43|Marecha|Royal Paladin|1784|94327774520
+44|Meka Ek|Elite Knight|1782|94093195719
+45|Drex Unstoppable|Elite Knight|1778|93371158552
+46|Baiana Truelove|Master Sorcerer|1774|92884217351
+47|Duke Dan|Master Sorcerer|1772|92557699809
+48|Dah Hawk|Master Sorcerer|1763|91092868637
+49|Fronersz|Elite Knight|1746|88477145180
+50|Priorzera|Master Sorcerer|1745|88352418655
+51|Bad Higz|Royal Paladin|1726|85450506913
+52|Guedao Noe|Exalted Monk|1715|83906647666
+53|Wilfer|Royal Paladin|1701|81756558762
+54|Devilek San|Royal Paladin|1698|81398427560
+55|Name Changed|Elite Knight|1685|79494589010
+56|Tequilao Truelove|Exalted Monk|1654|75156720581
+57|Horthobom|Royal Paladin|1653|75019602819
+58|Arraya|Elder Druid|1645|73942659274
+59|Nyraz|Elite Knight|1626|71386052739
+60|Cavaleira Shaw|Elite Knight|1614|69846659859
+61|Mads Max|Master Sorcerer|1614|69818188716
+62|Is Mael|Elder Druid|1609|69220287719
+63|Paulitos|Royal Paladin|1597|67732049181
+64|Ulvis|Elder Druid|1592|67114009774
+65|No Galantia|Royal Paladin|1586|66273610659
+66|Deck Shaww|Royal Paladin|1584|66064242698
+67|Sir Blackletter|Elite Knight|1580|65556799976
+68|Alfa Rafa|Royal Paladin|1576|64992906394
+69|Eri Cansado|Elite Knight|1571|64492605836
+70|Lady Moreca|Master Sorcerer|1568|64069578919
+71|Hagorunascaras|Elder Druid|1567|63964618667
+72|Loth Back|Elder Druid|1560|63148850571
+73|Brunao Tryhardz|Elite Knight|1549|61800508950
+74|Gastlyy|Royal Paladin|1548|61695331439
+75|Dugzera|Master Sorcerer|1543|61080357201
+76|Zotis|Master Sorcerer|1526|59090930216
+77|Benzedrina|Royal Paladin|1525|58892936908
+78|Ar Rogante|Royal Paladin|1524|58825010345
+79|Rapa Dura|Elite Knight|1518|58070326123
+80|Tiio Zumzum|Royal Paladin|1511|57292886533
+81|Olooz Rhaio|Elite Knight|1510|57157849789
+82|Sabio Guerreiro Vacariano|Elder Druid|1506|56786748199
+83|Guewe|Elite Knight|1505|56655017771
+84|Gladiador Anciao|Elite Knight|1502|56265180942
+85|Curandeiro Guardiao|Elder Druid|1501|56170972837
+86|Dallssz|Elder Druid|1500|56040372415
+87|Willelm Skybolt|Royal Paladin|1497|55788728950
+88|Vinced|Elder Druid|1495|55569938258
+89|Buuz Latinha|Master Sorcerer|1489|54806291802
+90|Denersz|Elite Knight|1487|54603323255
+91|Carlos Cansado|Sorcerer|1480|53816737339
+92|Mae Sol Teira|Elite Knight|1474|53218450848
+93|Brew Bane|Master Sorcerer|1468|52536985263
+94|Blame Mitel|Elite Knight|1468|52530001980
+95|Alecin|Master Sorcerer|1467|52408879942
+96|Poderes Absurdos|Elite Knight|1467|52406636969
+97|Causzerah|Elite Knight|1458|51465663505
+98|Poliwhirl|Elite Knight|1443|49918009288
+99|Frota Juniorr|Master Sorcerer|1440|49625281147
+100|Type deco hunter|Elder Druid|1430|48532766543
+101|Daslei Ek Dinovo|Elite Knight|1427|48257482690
+102|Deggal|Elite Knight|1426|48150030180
+103|Fuppey|Elite Knight|1425|48049286161
+104|Gerbatim|Elder Druid|1423|47920062490
+105|Raph|Elite Knight|1412|46787820815
+106|Vanutti Ek|Elite Knight|1407|46248232044
+107|Viperzao|Elite Knight|1385|44142789841
+108|Gilzerasz|Elite Knight|1381|43729810535
+109|Geo Eoh Bala|Royal Paladin|1378|43505579907
+110|Leewinter|Elder Druid|1378|43504272839
+111|Fehen|Elite Knight|1378|43438869455
+112|Polastreli Tryhardz|Master Sorcerer|1375|43205712690
+113|Thyrakos|Elite Knight|1373|42956963769
+114|Ignius Riland|Elite Knight|1369|42621443720
+115|Duke Draco|Elite Knight|1368|42550012287
+116|Cyanz|Elite Knight|1366|42330924927
+117|Kaitos Silverheart|Elite Knight|1361|41879168292
+118|Prime Credibilidades|Master Sorcerer|1361|41868092227
+119|Nelson no Cerza|Elder Druid|1360|41740484878
+120|Cesinha Vigarista|Master Sorcerer|1359|41732661744
+121|Geekzera|Elder Druid|1357|41492331300
+122|Duke Healer|Elder Druid|1356|41412168302
+123|Ber Na|Master Sorcerer|1352|41062124988
+124|Tu uk|Royal Paladin|1351|40994047576
+125|Wolux|Royal Paladin|1351|40926125132
+126|Neevez|Royal Paladin|1338|39801028196
+127|Lethalzinho Frost|Elder Druid|1336|39581261962
+128|Spytek|Royal Paladin|1336|39569380913
+129|Luke no San|Royal Paladin|1335|39499906840
+130|Junos Silverheart|Elder Druid|1328|38860216604
+131|King Knightly|Elite Knight|1325|38637973099
+132|Grilo Vis Hur|Master Sorcerer|1319|38157060012
+133|Tteuh|Elder Druid|1316|37835208596
+134|Asgarinha|Royal Paladin|1314|37725242995
+135|Dolly Insano|Elite Knight|1309|37223305029
+136|Dymyyy|Elder Druid|1298|36312200035
+137|Rieslinger|Elder Druid|1295|36061461374
+138|Plag Enjoyer|Elite Knight|1290|35656079845
+139|Tiaum Damassa|Elder Druid|1290|35650137221
+140|Narizzinho|Royal Paladin|1286|35350960355
+141|Amandah|Elite Knight|1285|35233879563
+142|Skariusz|Master Sorcerer|1281|34910929928
+143|Brun Brasil|Master Sorcerer|1276|34491152754
+144|Aseral|Elite Knight|1271|34087962956
+145|Zukin|Elder Druid|1271|34080570634
+146|Fred the Insane|Royal Paladin|1268|33888161975
+147|Churras|Royal Paladin|1267|33816128631
+148|Kyos Mosus|Royal Paladin|1265|33600544021
+149|Healing Siosz|Elder Druid|1263|33464338158
+150|Priorzao|Elite Knight|1254|32742197278
+151|Magic Nenec|Royal Paladin|1252|32566502250
+152|Voldyz|Exalted Monk|1251|32533100211
+153|Varus Ironman|Royal Paladin|1249|32341396840
+154|Monk Di Calvo|Exalted Monk|1248|32258361309
+155|Belgra Lord|Elite Knight|1243|31862938782
+156|Kaiovas Sorc|Master Sorcerer|1241|31773075632
+157|Fiooti|Elder Druid|1241|31752293463
+158|Gran Pedila Spirit|Elder Druid|1239|31583513495
+159|Pretii|Elder Druid|1239|31556907983
+160|Pe Dila|Elite Knight|1228|30756184839
+161|Kalki|Elite Knight|1223|30350221508
+162|Sousinha Sniper|Royal Paladin|1221|30198265542
+163|Darkside Luke|Master Sorcerer|1220|30123036348
+164|Anatomia Strachu|Royal Paladin|1217|29946547599
+165|Shoxxzera|Elder Druid|1213|29651241881
+166|The Butcheer|Royal Paladin|1210|29398590414
+167|Guizz Nettdown|Elder Druid|1209|29344289570
+168|Catnipsz|Elder Druid|1209|29331409266
+169|Weditta|Royal Paladin|1209|29327843997
+170|Im Lunamazing|Elder Druid|1204|29005127060
+171|Hany Meowth|Elite Knight|1201|28794165753
+172|Don Casemari|Elite Knight|1196|28434436210
+173|Kas Sol|Elder Druid|1195|28346071038
+174|Dimynelson|Exalted Monk|1195|28338803566
+175|Vulgo Raphaeta|Elite Knight|1193|28199508723
+176|Astary|Elite Knight|1193|28191444059
+177|Wanted Lonnan|Elite Knight|1192|28133470093
+178|Mestree Kinaa|Elite Knight|1191|28017130287
+179|Hosuwo|Master Sorcerer|1188|27851314618
+180|Duff The Wise|Master Sorcerer|1186|27686000586
+181|Sanzor Invencivel|Exalted Monk|1184|27567372547
+182|Alley Frog|Master Sorcerer|1174|26876886955
+183|Vandrinho|Elite Knight|1174|26850427557
+184|Rizomar|Exalted Monk|1168|26460550191
+185|Nelson no Tak|Elder Druid|1166|26342370158
+186|No Primal Ed|Elder Druid|1166|26326642017
+187|Tchevelle|Elite Knight|1163|26086328855
+188|Jorgernaut the Great|Royal Paladin|1161|25970879354
+189|Robacena Prime|Elite Knight|1154|25482531019
+190|Tylko Ziomus|Elder Druid|1150|25261427201
+191|Sane Insaneavel|Elder Druid|1147|25042203350
+192|Brooneek|Master Sorcerer|1143|24816856520
+193|Kiprior|Elder Druid|1143|24816844451
+194|Azul Vivi|Elder Druid|1143|24776323823
+195|Goodskills Gems|Elder Druid|1142|24748193627
+196|Reevoltado|Elder Druid|1141|24668044606
+197|Abeast Addon|Royal Paladin|1135|24256239108
+198|Farmer Tryhardz|Elite Knight|1131|24038043910
+199|Je es|Elder Druid|1131|24020759489
+200|Darky Villion|Royal Paladin|1127|23762425139
+201|Mini Lethalzinho|Elder Druid|1127|23751176584
+202|Rieslinger Drei|Elder Druid|1125|23656381013
+203|Teiixeiraa|Elder Druid|1123|23537943536
+204|Nevin Lepus|Elite Knight|1120|23314382349
+205|Susi Tardis|Master Sorcerer|1117|23111629301
+206|Bonglear|Elite Knight|1116|23097594476
+207|Thii Pally|Royal Paladin|1115|23027726587
+208|Blkzera|Elder Druid|1115|23023100504
+209|Sir Cobolero|Elite Knight|1115|22983659648
+210|Bjorn Leif|Elite Knight|1112|22810307382
+211|Boyfaarmeer|Elite Knight|1111|22759957834
+212|Luke no Flam|Master Sorcerer|1110|22710371548
+213|Mi Chi|Elite Knight|1102|22239778514
+214|Dcaari|Elite Knight|1098|21951669994
+215|Rilippi|Master Sorcerer|1090|21502320292
+216|Silkyy|Elder Druid|1090|21469830517
+217|Speyburn|Master Sorcerer|1089|21435757427
+218|Hany Mew|Druid|1089|21414762089
+219|Guuns|Royal Paladin|1088|21393533335
+220|Luisao Isadora Exclusive|Elder Druid|1087|21332786286
+221|Elza ek|Elite Knight|1086|21272753859
+222|Kaalee|Elder Druid|1085|21224517565
+223|Pagodeiiro Calvo|Elite Knight|1083|21092059476
+224|Kerberus Soul|Master Sorcerer|1079|20850959478
+225|Wavinho Missinho|Master Sorcerer|1079|20832127460
+226|Manquinho|Elite Knight|1078|20777233889
+227|Mouton|Exalted Monk|1078|20763009211
+228|Gabz Empacado|Elite Knight|1073|20474923282
+229|Kadarn|Elite Knight|1072|20458790986
+230|Ayonica|Elite Knight|1071|20388915461
+231|Saint Villion|Elder Druid|1070|20334095598
+232|Kazan Dog|Royal Paladin|1070|20309145411
+233|Sauloso|Master Sorcerer|1067|20140819187
+234|Teuseck|Elite Knight|1064|20004144298
+235|Neevez Relajado|Royal Paladin|1064|19992407988
+236|Topuro|Royal Paladin|1063|19919132461
+237|Alkalyn Pyrosage|Master Sorcerer|1061|19794894796
+238|Dedokz|Paladin|1055|19498216587
+239|Amy Serenity|Elder Druid|1054|19437641397
+240|Goth Knight|Elite Knight|1052|19335533870
+241|Nicolaszeroh|Royal Paladin|1051|19240311222
+242|Extaa|Elite Knight|1050|19187536180
+243|Misto Salada Egg|Elite Knight|1049|19158913803
+244|Betonowy Simba|Elite Knight|1042|18788818549
+245|Zoogoo|Elder Druid|1041|18729932729
+246|Havok Ravage|Master Sorcerer|1038|18534157849
+247|Nirots|Elite Knight|1035|18397684062
+248|Baarbudo|Elder Druid|1030|18110612199
+249|Cerza Hiblessyes|Elder Druid|1026|17943826680
+250|Japassauro|Master Sorcerer|1026|17915425716
+251|Vy Se|Master Sorcerer|1025|17848241223
+252|Morpheas|Royal Paladin|1024|17818856122
+253|Bilozon|Elite Knight|1019|17567936728
+254|Silordel|Elite Knight|1019|17554152322
+255|Gran Arcane Spirit|Elite Knight|1019|17545214252
+256|Taka hashi|Elite Knight|1019|17545159494
+257|Midzz|Royal Paladin|1016|17401788238
+258|Brenin Moedasz Irresistivel|Elite Knight|1016|17398006485
+259|Vaal inci aga|Master Sorcerer|1016|17397897586
+260|Toxic Art|Elite Knight|1016|17376733419
+261|Demonexk|Royal Paladin|1014|17294902262
+262|Abrick Deathstorm|Elite Knight|1014|17275547727
+263|Bantyzerah|Elder Druid|1012|17220449908
+264|Avemarros|Elder Druid|1012|17174389858
+265|Ricosz|Elite Knight|1011|17121700862
+266|Tatuzito Full Pve|Knight|1007|16952920967
+267|Schba|Elite Knight|1006|16904244459
+268|Chocostarr|Master Sorcerer|1003|16731747406
+269|Alregon|Elder Druid|1002|16707157458
+270|Fullrandom Forsell|Elder Druid|1002|16701869379
+271|Immovable Sovereign|Elite Knight|1002|16695373598
+272|Telnerzito Full Pve|Elder Druid|1001|16648397902
+273|Zukinzinho|Elder Druid|1000|16602253590
+274|Brutinsz Omni|Master Sorcerer|994|16287300117
+275|Sir Rodless|Elder Druid|993|16260307292
+276|Zainzin|Royal Paladin|992|16210938292
+277|Mestre Queijo|Elite Knight|989|16071030250
+278|True Harmaxis|Royal Paladin|987|15953193888
+279|Ninja no Nelson|Elite Knight|987|15952821744
+280|Monk Fracassado|Exalted Monk|980|15628958882
+281|Marxenho|Royal Paladin|980|15624776093
+282|Su Bako|Royal Paladin|979|15553918969
+283|Perrout Ek|Elite Knight|976|15431399423
+284|Wishs|Elite Knight|976|15414210645
+285|Devv Up|Elite Knight|974|15311850792
+286|Misto Lejo|Elder Druid|968|15032183521
+287|Shoiz|Elite Knight|967|15002868040
+288|Reevoltadoz|Elder Druid|967|14987128200
+289|Jason Deluro|Royal Paladin|958|14563855928
+290|Parametro Arda|Master Sorcerer|958|14563529209
+291|Ranon Noe|Master Sorcerer|957|14549183064
+292|Elys Lowe|Elite Knight|955|14444011066
+293|Xurispa|Elder Druid|951|14262218967
+294|Pathintany|Elder Druid|951|14255485196
+295|Arroz Com Batata|Elite Knight|948|14116587122
+296|Wizard Debochado|Sorcerer|942|13860423615
+297|Super Pratinha|Elite Knight|942|13854703000
+298|Guaxinim Selvagem|Paladin|940|13784294166
+299|Penguinm|Master Sorcerer|939|13746840021
+300|Kryja|Elite Knight|939|13722756320
+301|Fanndr|Elite Knight|939|13719058238
+302|Colltz|Elite Knight|933|13491488225
+303|Hila Strife|Elite Knight|933|13464035011
+304|Dede Ansioso|Royal Paladin|928|13248848461
+305|Shyono|Royal Paladin|928|13236626366
+306|Pkzera|Royal Paladin|927|13203511685
+307|Vinii Malvadeza|Master Sorcerer|924|13103484574
+308|Kelvin Klein|Elite Knight|922|13018171471
+309|Schnekel Respeitavel|Exalted Monk|920|12901633666
+310|Shann Perez|Elite Knight|920|12894098799
+311|Syrax Liippi|Elite Knight|918|12832883903
+312|Diego Burnautado|Elder Druid|916|12738340443
+313|Nocny von Evening|Elite Knight|914|12676627702
+314|Fred zera|Royal Paladin|913|12611583021
+315|Arkfine|Elite Knight|909|12462427743
+316|Cuelhoo|Elite Knight|908|12409201787
+317|Anna Winter|Elite Knight|907|12354706507
+318|Moramed|Master Sorcerer|905|12294588773
+319|Lord Azagthoth|Elite Knight|904|12236722439
+320|Hyuzah|Master Sorcerer|903|12226642725
+321|Iago el Curandeiro|Elder Druid|900|12083639460
+322|Vasttator|Elite Knight|899|12036385141
+323|Eca Zao|Elite Knight|898|11997083542
+324|Lemon Pig|Master Sorcerer|897|11955242775
+325|Bartiira|Elder Druid|896|11931490735
+326|Otsutsuki Kiriu|Elder Druid|894|11836731281
+327|Galletita uwu|Elite Knight|893|11817996052
+328|Centuriun|Elite Knight|893|11792744337
+329|Moorti|Elder Druid|892|11777823654
+330|Pandora Pax|Elite Knight|892|11777441564
+331|Vanderlei Ek Dinovo|Elite Knight|890|11674012611
+332|Zhavyun|Elite Knight|888|11598698469
+333|Blaade Knight|Elite Knight|885|11509267737
+334|Solowiec|Elite Knight|885|11479225135
+335|Hany Witch|Elder Druid|884|11450543246
+336|Izornelson|Elite Knight|882|11392046619
+337|Brozion|Master Sorcerer|881|11356996210
+338|Yamandu Gente Bonissima|Elite Knight|881|11340439228
+339|Verdao Atirador|Royal Paladin|878|11222407223
+340|Alfredo Ultimo|Elite Knight|876|11136068758
+341|Sigrid Supreme|Elite Knight|872|11001451296
+342|Raz Comportado|Elder Druid|872|10991806416
+343|Devv Karretao|Elite Knight|870|10927922775
+344|Last Anngel|Royal Paladin|870|10904146715
+345|Truezao|Exalted Monk|869|10877865516
+346|Kerms|Royal Paladin|868|10837397857
+347|Un named|Knight|867|10803794976
+348|Scher the Knight|Elite Knight|865|10736387266
+349|Urssuwo|Elder Druid|865|10735980394
+350|Tytanicos|Elite Knight|864|10703105061
+351|Relentless Nino|Elder Druid|864|10702211205
+352|Grappig|Royal Paladin|863|10672508791
+353|Jacques|Royal Paladin|863|10668334716
+354|Tenente Mussarella|Elite Knight|861|10600548335
+355|Kraz Odian|Elite Knight|861|10580048759
+356|Tempestuosoo|Elder Druid|861|10576600822
+357|Gunzer|Elite Knight|860|10559387597
+358|Davizin Von Terryer|Elder Druid|860|10555345397
+359|Feanor Melkor|Elite Knight|859|10523634266
+360|Dawno Nie Grane|Elite Knight|859|10521534833
+361|Ator|Royal Paladin|858|10460149399
+362|Huppermago|Master Sorcerer|856|10410322172
+363|Hayato Rai|Elite Knight|856|10404532706
+364|Nevia Acalarius|Elder Druid|856|10389639170
+365|Ogden Morrow|Master Sorcerer|856|10385690851
+366|Tuli Ow|Royal Paladin|852|10268908246
+367|Ruiivaa|Elite Knight|852|10251240759
+368|Burtantan|Exalted Monk|852|10241068378
+369|Peverezo|Elite Knight|851|10209423798
+370|Quersio fazdruid|Elder Druid|851|10208308450
+371|Thorin Soulblade|Elite Knight|851|10203506381
+372|Iago el Inevitable|Elite Knight|848|10115133058
+373|Aquanoble|Elite Knight|848|10093532083
+374|Dedinho No Sio|Elder Druid|847|10082557381
+375|Forezzk|Knight|846|10049078149
+376|Gicownz|Elite Knight|844|9963074043
+377|Titoso|Elite Knight|844|9955568928
+378|Monzz Full Pve|Elite Knight|842|9909933466
+379|Tictum Tictey Jalibrau|Knight|842|9893310434
+380|Dargo Lerdok|Royal Paladin|839|9778812069
+381|Alucard Ice|Elder Druid|836|9701933134
+382|Roo ddi|Exalted Monk|836|9694189550
+383|Sensei Dan|Elite Knight|836|9689902735
+384|Lorek Awesome Keepline|Elite Knight|836|9674337467
+385|Oathcaster|Master Sorcerer|833|9595091496
+386|Opie Racha Cranio|Elite Knight|833|9573287700
+387|None Flow|Master Sorcerer|831|9517183621
+388|Xar Lovinha|Knight|830|9464340874
+389|Sandogrind Paladino|Royal Paladin|828|9402917011
+390|Ramon The Creator|Royal Paladin|827|9374576157
+391|Dahaka|Elite Knight|827|9374527413
+392|Elite Gqral|Elite Knight|827|9365042395
+393|Bet On Yourself|Master Sorcerer|826|9332700594
+394|Mortii|Elder Druid|824|9271091876
+395|Little Ouro|Elite Knight|823|9249556229
+396|Modelao Alfa|Elite Knight|819|9103618430
+397|Narave|Elder Druid|819|9097742300
+398|Elan Striker|Exalted Monk|818|9088118898
+399|Magikazie|Elder Druid|817|9046496049
+400|Dudz Royal|Royal Paladin|815|8981042104
+401|Aaryn Knight|Elite Knight|815|8957624438
+402|Xalnor|Elite Knight|813|8919209598
+403|Reforge|Elite Knight|813|8906590037
+404|Potlart Dammysan|Elite Knight|813|8901977332
+405|Akiles Skah|Elite Knight|813|8896126825
+406|Azzury|Royal Paladin|811|8831840854
+407|Lipomax|Elite Knight|811|8828948127
+408|Darky Armstrong|Royal Paladin|810|8801895421
+409|Agust Ironman|Elder Druid|809|8787191046
+410|Unsparing|Royal Paladin|809|8767154639
+411|Monkatzu|Exalted Monk|808|8738719241
+412|Tico Tico Balacobaco|Knight|807|8697341119
+413|Viperzin|Elite Knight|806|8663795321
+414|Cranif Ironman|Master Sorcerer|805|8648441004
+415|Kal Vasnik|Royal Paladin|802|8547298922
+416|Alb clavadeouro|Elite Knight|800|8494014477
+417|Jorgizon|Elder Druid|798|8432374754
+418|Monk Da Vinci|Exalted Monk|792|8241189746
+419|Pobrimm|Elite Knight|792|8232393342
+420|Elite Smigiel|Elite Knight|792|8227784314
+421|Jacarets|Elite Knight|789|8138857864
+422|Cortexy|Royal Paladin|788|8095584868
+423|Kenvor|Elite Knight|786|8045700924
+424|The Costela|Royal Paladin|786|8044578621
+425|Rorro Pacembra|Elite Knight|783|7963107434
+426|Waka Laka Reincarnation|Exalted Monk|780|7857218266
+427|Beaga Desempregado|Royal Paladin|779|7842412381
+428|Barba Descansada|Master Sorcerer|778|7799618618
+429|Nielzor|Elite Knight|776|7752804147
+430|Gleissolo Ironman|Elite Knight|775|7709952460
+431|Hiirasawa|Master Sorcerer|774|7678115624
+432|Sinnerz|Elder Druid|772|7638584519
+433|Nizupn|Elder Druid|772|7613880893
+434|Shil Nephra|Knight|772|7612272623
+435|Pres Ciso|Elite Knight|771|7581754627
+436|Pizza Pally|Royal Paladin|769|7528975318
+437|Frankiies|Elite Knight|769|7525554322
+438|Itz Megan|Elder Druid|768|7498465984
+439|Frenzyaxe|Exalted Monk|767|7488938446
+440|Aduukss|Druid|767|7481572984
+441|Maga Pipia|Master Sorcerer|764|7392273492
+442|Angry Hulk|Elite Knight|764|7382012069
+443|Akuma Nikaido|Elite Knight|763|7356858548
+444|Zepherim|Elite Knight|762|7338614354
+445|Miazy|Royal Paladin|762|7336491899
+446|Phzinhoh|Elite Knight|760|7283530648
+447|Knight Jair|Elite Knight|759|7234084878
+448|Lelouch Hunted|Elder Druid|758|7227755117
+449|Lawyer Win|Elite Knight|757|7189284878
+450|Titan Forged|Knight|755|7141235928
+451|Hjundai|Elite Knight|755|7121655900
+452|Soul Dyn|Royal Paladin|754|7093303663
+453|Monquiy|Exalted Monk|753|7077627734
+454|Mage of Camarote|Master Sorcerer|752|7049938978
+455|Fazzter|Elder Druid|752|7035125443
+456|Bultad|Elite Knight|751|7020189643
+457|Zolkir the Therapist|Royal Paladin|751|7004211206
+458|Truxton Paladin|Royal Paladin|750|6993522514
+459|Cazian|Elite Knight|750|6991251172
+460|Atracker|Exalted Monk|750|6979157025
+461|Gran Igao Spirit|Exalted Monk|748|6924225081
+462|Um Velho Jogador|Exalted Monk|748|6922650519
+463|Kakozon|Elite Knight|747|6896563439
+464|Lohane Vekanandre Raiolaser|Sorcerer|746|6886605710
+465|Mini Pagodeiro|Elite Knight|745|6837136209
+466|Flynks|Elite Knight|744|6810081435
+467|Vastattus|Master Sorcerer|743|6787369170
+468|Belphemon|Royal Paladin|742|6773492582
+469|Jahdara|Royal Paladin|742|6755409766
+470|Uchiha Pasoka|Royal Paladin|740|6714844377
+471|Farza Knight|Elite Knight|740|6707993051
+472|Favaro Archer|Royal Paladin|740|6706877675
+473|Brenoob|Exalted Monk|739|6672975090
+474|Mark Wallace|Royal Paladin|738|6656532940
+475|Maniak Infernal Punch|Exalted Monk|738|6647211264
+476|Sage Sancti|Elite Knight|737|6620776626
+477|El Farax|Elder Druid|736|6614477981
+478|Soliloquio|Elite Knight|736|6612327869
+479|Maximus Shotz|Elite Knight|736|6590919569
+480|Lagartixa frita|Master Sorcerer|735|6579328762
+481|Curando Titoso|Elder Druid|735|6578624040
+482|Azzxz|Elder Druid|735|6567936185
+483|Scrype|Elite Knight|735|6567200049
+484|Zyluz|Master Sorcerer|732|6491563932
+485|Shaco In Box|Elite Knight|730|6450748632
+486|Tankila|Elite Knight|729|6430250294
+487|Aetherial Zaerus|Exalted Monk|729|6406007013
+488|Voufazer Umdruid|Druid|726|6331730771
+489|Maria Duarda|Elder Druid|726|6326710506
+490|Dari ghan|Royal Paladin|725|6315289793
+491|Metatrom|Knight|724|6289442893
+492|Sarah Hellfist|Elder Druid|722|6232032844
+493|Puutifiree|Elite Knight|722|6223859190
+494|Pan Korkodyl|Elite Knight|722|6222486008
+495|Doom Leleh|Elder Druid|721|6217464160
+496|Gahk|Elite Knight|720|6190741922
+497|Valen Donada|Elite Knight|719|6164632822
+498|Yoriiichi|Elite Knight|719|6153466780
+499|Ueslei|Elite Knight|718|6130211240
+500|Fred zin|Elder Druid|718|6120968413
